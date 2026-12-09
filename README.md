@@ -4,7 +4,7 @@
   <p><strong>Live WvW and PvE combat stats for Guild Wars 2</strong></p>
   <p>See who joined the fight, what each side did, and how your squad performed.</p>
   <p>
-    <a href="https://github.com/SBP1213/ScubaSheevesWvWAddons/releases/latest"><strong>Download the latest release</strong></a>
+    <a href="https://github.com/SBP1213/Fights-By-Sheeves/releases/latest"><strong>Download the latest release</strong></a>
     &nbsp;·&nbsp; <a href="#install">Install</a>
     &nbsp;·&nbsp; <a href="#dependencies">Dependencies</a>
     &nbsp;·&nbsp; <a href="#screenshots">Screenshots</a>
@@ -37,7 +37,7 @@
 ## Install
 
 1. Install **Nexus** and use **Nexus → Addons → Library** to install **ArcDPS**. Restart Guild Wars 2 to load ArcDPS. [Nexus installation guide](https://raidcore.gg/gw2/guides/tools/nexus/installation) · [Nexus ArcDPS setup](https://raidcore.gg/gw2/guides/tools/nexus/compatibility#arcdps-and-its-extensions)
-2. Download the **Fights.by.Sheeves.dll** asset and place it in the `addons` folder inside your Guild Wars 2 installation. [Latest release](https://github.com/SBP1213/ScubaSheevesWvWAddons/releases/latest)
+2. Download the **Fights.by.Sheeves.dll** asset and place it in the `addons` folder inside your Guild Wars 2 installation. [Latest release](https://github.com/SBP1213/Fights-By-Sheeves/releases/latest)
 3. Open **Nexus → Addons → Installed** and load **Fights by Sheeves**. The matching window opens in WvW or PvE. If you closed it manually, reopen it through the addon's **Configure** menu in Nexus.
 
 Nexus checks GitHub for new versions after installation. You can also select **Check for Updates** in Nexus. If you still have the original `1.0.0` DLL, replace it manually once to switch to the GitHub updater. [Nexus update guide](https://raidcore.gg/gw2/guides/tools/nexus/installation#updating)
@@ -64,7 +64,7 @@ For healing, open **Heal Stats Options** and enable **Share live stats** and **L
 
 Live tracking works with ArcDPS logging off. WvW counts reflect players the addon observed participating in the fight. Coverage for off-squad allies and opponents depends on what ArcDPS exposes and on compatible game and addon builds. A dash means the data for that row or stat is unavailable.
 
-If a game or ArcDPS update changes what is available, include the addon versions, game mode, and an anonymized screenshot when reporting it. [Report an issue](https://github.com/SBP1213/ScubaSheevesWvWAddons/issues/new)
+If a game or ArcDPS update changes what is available, include the addon versions, game mode, and an anonymized screenshot when reporting it. [Report an issue](https://github.com/SBP1213/Fights-By-Sheeves/issues/new)
 
 ---
 
