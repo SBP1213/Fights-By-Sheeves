@@ -1,0 +1,2 @@
+# Publish addon DLLs as GitHub Release assets.
+*.dll
