@@ -6,6 +6,7 @@
   <p>
     <a href="https://github.com/SBP1213/Fights-By-Sheeves/releases/latest"><strong>Download the latest release</strong></a>
     &nbsp;·&nbsp; <a href="#install">Install</a>
+    &nbsp;·&nbsp; <a href="#set-up-your-overlay">Setup tips</a>
     &nbsp;·&nbsp; <a href="#dependencies">Dependencies</a>
     &nbsp;·&nbsp; <a href="#screenshots">Screenshots</a>
   </p>
@@ -27,12 +28,12 @@
     <th width="50%">Opponent specializations</th>
   </tr>
   <tr>
-    <td valign="top"><a href="assets/wvw-summary.png"><img src="assets/wvw-summary.png" alt="WvW Summary with squad, off-squad, and three team tabs and a combat timer" width="460"></a></td>
+    <td valign="top"><a href="assets/wvw-summary.png"><img src="assets/wvw-summary.png" alt="WvW fight summary with Squad, Off Squad and three color-coded teams, a combat timer, and stat icons" width="460"></a></td>
     <td valign="top"><a href="assets/wvw-specializations.png"><img src="assets/wvw-specializations.png" alt="Anonymous WvW team rows with profession and elite specialization icons" width="460"></a></td>
   </tr>
 </table>
 
-*These beta screenshots show the overlay layout. Select either image to view it at full size.*
+*Select either screenshot to view it at full size.*
 
 ## Install
 
@@ -49,16 +50,38 @@ Nexus checks GitHub for new versions after installation. You can also select **C
 | [Nexus](https://raidcore.gg/gw2/nexus) | **Required** | Loads the overlay and manages updates. |
 | [ArcDPS](https://www.deltaconnected.com/arcdps/) | **Required for combat capture** | Supplies live combat events. ArcDPS file logging is optional. |
 | [ArcDPS Healing Stats](https://github.com/Krappa322/arcdps_healing_stats/releases/tag/v2.20.rc1) | **Optional** | Adds Healing, Barrier, Heal + Barrier, and their per-second columns for reporting squad members. **2.20rc1** is the verified build. |
-| [ArcDPS Unofficial Extras](https://github.com/Krappa322/arcdps_unofficial_extras_releases/releases) | **Optional** | Keeps subgroup assignments current as players move between groups, even between combat events. ArcDPS supplies basic subgroup assignments on its own. |
+| [ArcDPS Unofficial Extras](https://github.com/Krappa322/arcdps_unofficial_extras_releases/releases) | **Optional** | Enables graphics presets and keeps subgroup assignments current as players move between groups. ArcDPS supplies basic subgroup assignments on its own. |
 
 For healing, open **Heal Stats Options** and enable **Share live stats** and **Log healing to EVTC logs**. The second option also publishes the events that the overlay reads live. ArcDPS WvW file logging can stay off. In Fights by Sheeves, right-click a header and enable the columns you want under **Visible columns → Healing & Barrier**. [Healing Stats setup](https://github.com/Krappa322/arcdps_healing_stats/blob/master/README.md)
 
 ## Set up your overlay
 
-- **Make the table yours.** Right-click a header to browse stat categories and hover a column for its description. Sort, reorder, and resize columns. Choose names, symbols, or both and set header and row alignment.
-- **Save layouts.** Save named configurations with column choices, widths, order, window size, and position. Use **Update existing** to keep changes under the same name. WvW tabs share a layout, and PvE has its own. Each window can be locked in place.
-- **Choose when a fight ends.** WvW can follow your combat state or the squad's, with adjustable grace and inactivity timers. After a fight ends, the latest results stay visible until the next fight starts.
-- **Review a fight.** Each mode keeps the last 20 completed fights while the addon stays loaded. WvW History can compare a live snapshot with a matching ArcDPS `.evtc` or `.zevtc` log when available.
+### Choose and arrange columns
+
+1. Right-click a table header and open **Visible columns**. Start with **DPS**, **Damage Taken**, **Downs dealt**, **Kills**, **Strips**, and **Cleanses** for a compact WvW view. Hover a stat in the menu to see what it measures.
+2. Click a header to sort. Drag headers to reorder them and drag the dividers to resize. Enable **Rank** under **Overview** to number player rows in the current sort order.
+3. Open **Column appearance** to choose a name, symbol, or both for the header and to set header and row alignment. In WvW, use **Show advanced columns** for Analytics by Sheeves.
+
+### Save and restore a layout
+
+1. Arrange your columns, then size and position the window. From the header menu, open **Column configurations**, enter a name, and select **Save current**.
+2. Pick a layout under **Apply configuration**. After changing the layout or moving the window, use **Update existing** to save over the same name.
+3. To share a layout, open **Apply configuration → Copy share code** and select its name. To load a shared layout, copy its code and use **Apply configuration → Import from clipboard**.
+
+Use **Settings → Lock window position** to anchor the overlay. WvW tabs share a layout, and PvE has its own.
+
+### Use graphics presets
+
+1. Set your graphics in Guild Wars 2. In either overlay, open **Graphics**, type a preset name, and select **Save current graphics**. Select the preset later under **Apply preset**.
+2. In **Nexus → Fights by Sheeves → Configure**, enable **Auto-sync graphics by game mode** and assign presets for WvW and PvE. You can also assign a PvP preset. PvP uses the PvE preset until you choose one.
+3. Select **Manage graphics presets** in the same Configure panel to save or apply presets in PvP or Heart of the Mists.
+
+Graphics switching requires ArcDPS, Unofficial Extras, and a supported Guild Wars 2 build.
+
+### Review fights
+
+- In WvW, open **Settings** to choose when the fight ends. You can follow your combat state or the squad's and adjust the grace and inactivity timers. The latest results stay visible until the next fight starts.
+- Open **History** to review one of the last 20 completed fights per mode while the add-on is loaded. **Back to live** returns to the current or most recent fight. WvW History opens on **Recorded snapshot** and can show a matching ArcDPS `.evtc` or `.zevtc` log.
 
 ## About live coverage
 
